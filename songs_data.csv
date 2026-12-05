@@ -1,0 +1,51 @@
+songid,artistname,genre,releaseyear,duration,mood,bpm,songname,album
+1,bruno mars,pop,2009,3.0,happy,454,24k Magic,24K
+2,Dua Lipa,Pop,2020,3.2,Upbeat,124,Don't Start Now,Future Nostalgia
+3,Tame Impala,Indie/Alternative,2015,4.2,Dreamy,112,The Less I Know,Currents
+4,Miles Davis,Jazz,1959,5.6,Smooth,80,So What,Kind of Blue
+5,Avicii,EDM,2013,4.2,Uplifting,128,Wake Me Up,TRUE
+6,Aretha Franklin,Soul/Blues,1967,2.8,Empowering,108,Respect,I Never Loved a Man the Way I Love You
+7,Aretha Franklin,Soul/Blues,1967,2.8,Empowering,108,I Say a Little Prayer,Aretha: The Queen of Soul
+8,Jinsang,Lo-Fi,2016,2.8,Relaxing,60,Affection,Life
+9,Ramones,Punk,1976,2.2,Rebellious,160,Blitzkrieg Bop,Ramones
+10,Daft Punk,EDM,2013,6.0,Futuristic,124,Get Lucky,Random Access Memories
+11,Hans Zimmer,Classical/Instrumental,2010,4.5,Cinematic,88,Time,Inception Soundtrack
+12,Dolly Parton,Country,1973,2.8,Warm,100,Jolene,Jolene
+13,Kendrick Lamar,Hip-Hop,2015,5.3,Intense,110,Alright,To Pimp a Butterfly
+14,Dua Lipa,Pop,2020,3.2,Upbeat,124,Don't Start Now,Future Nostalgia
+15,Tupac Shakur,Hip-Hop,1996,4.2,Reflective,90,Changes,Greatest Hits
+16,Tupac Shakur,Hip-Hop,1996,4.2,Reflective,90,Dear Mama,Greatest Hits
+17,Johnny Cash,Country,1963,3.2,Storytelling,95,Ring of Fire,Ring of Fire: The Best of Johnny Cash
+18,Arctic Monkeys,Indie/Alternative,2013,3.5,Cool,84,Do I Wanna Know?,AM
+19,Ludwig van Beethoven,Classical/Instrumental,1808,7.5,Dramatic,90,Symphony No. 5,Beethoven: Symphonies
+20,Hans Zimmer,Classical/Instrumental,2010,4.5,Cinematic,88,Time,Inception Soundtrack
+21,Iron Maiden,Metal,1982,4.0,Epic,150,Run to the Hills,The Number of the Beast
+22,Miles Davis,Jazz,1959,5.6,Smooth,80,So What,Kind of Blue
+23,Ludwig van Beethoven,Classical/Instrumental,1808,7.5,Dramatic,90,Symphony No. 5,Beethoven: Symphonies
+24,Alicia Keys,R&B,2001,4.0,Soulful,90,Fallin',Songs in A Minor
+25,John Coltrane,Jazz,1965,7.2,Sophisticated,85,A Love Supreme,A Love Supreme
+26,Led Zeppelin,Rock,1971,8.0,Epic,82,Stairway to Heaven,Led Zeppelin IV
+27,Metallica,Metal,1991,6.5,Aggressive,120,Enter Sandman,Metallica
+28,Tame Impala,Indie/Alternative,2015,4.2,Dreamy,112,The Less I Know The Better,Currents
+29,Madonna,Pop,1984,3.5,Energetic,120,Like a Virgin,Like a Virgin
+30,Dua Lipa,Pop,2020,3.2,Upbeat,124,Don't Start Now,Future Nostalgia
+31,Led Zeppelin,Rock,1971,8.0,Epic,82,Stairway to Heaven,Led Zeppelin IV
+32,Dolly Parton,Country,1973,2.8,Warm,100,Jolene,Jolene
+33,Iron Maiden,Metal,1982,4.0,Epic,150,Run to the Hills,The Number of the Beast
+34,Johnny Cash,Country,1963,3.2,Storytelling,95,Ring of Fire,Ring of Fire: The Best of Johnny Cash
+35,Ludwig van Beethoven,Classical/Instrumental,1808,7.5,Dramatic,90,Symphony No. 5,Beethoven: Symphonies
+36,B.B. King,Soul/Blues,1970,5.0,Bluesy,75,The Thrill Is Gone,Completely Well
+37,Ludwig van Beethoven,Classical/Instrumental,1808,7.5,Dramatic,90,Symphony No. 5,Beethoven: Symphonies
+38,Avicii,EDM,2013,4.2,Uplifting,128,Wake Me Up,TRUE
+39,Iron Maiden,Metal,1982,4.0,Epic,150,Run to the Hills,The Number of the Beast
+40,Green Day,Punk,1994,2.9,Energetic,190,Basket Case,Dookie
+41,Kendrick Lamar,Hip-Hop,2015,5.3,Intense,110,Alright,To Pimp a Butterfly
+42,John Coltrane,Jazz,1965,7.2,Sophisticated,85,A Love Supreme,A Love Supreme
+43,Tupac Shakur,Hip-Hop,1996,4.2,Reflective,90,Changes,Greatest Hits
+44,Tupac Shakur,Hip-Hop,1996,4.2,Reflective,90,Changes,Greatest Hits
+45,Metallica,Metal,1991,6.5,Aggressive,120,Enter Sandman,Metallica
+46,Alicia Keys,R&B,2001,4.0,Soulful,90,Fallin',Songs in A Minor
+47,Aretha Franklin,Soul/Blues,1967,2.8,Empowering,108,Respect,I Never Loved a Man the Way I Love You
+48,Tame Impala,Indie/Alternative,2015,4.2,Dreamy,112,The Less I Know The Better,Currents
+49,Queen,Rock,1975,2.15,Dramatic,72,We Will Rock You,A Night at the Opera
+50,Jinsang,Lo-Fi,2016,2.8,Relaxing,60,Affection,Life
