@@ -19,47 +19,55 @@ BASE_DIR = Path(__file__).resolve().parent
 SONGS_FILE = BASE_DIR / "songs_data.csv"
 ARTISTS_FILE = BASE_DIR / "artistname.csv"
 
-# The four answers each contribute mood signals. The strongest combined signal
+# Five quick answers contribute mood signals. The strongest combined signal
 # is matched to a mood label present in the user's song collection.
 QUESTIONS = [
     (
-        "What kind of energy would feel right?",
-        ["Low and peaceful", "Steady and thoughtful", "Bright and lively", "Big and powerful"],
+        "Pick your soundtrack energy:",
+        ["Quiet sunrise", "Steady cruise", "Colorful dance scene", "Hero moment"],
     ),
     (
-        "Which feeling is closest to yours?",
+        "What feeling is visiting today?",
         ["Calm", "Thoughtful", "Cheerful", "Confident", "Dreamy", "Intense"],
     ),
     (
-        "What pace sounds good right now?",
-        ["Slow", "Medium", "Fast", "No preference"],
+        "Choose your adventure pace:",
+        ["Slow stroll", "Easygoing", "Full speed", "Surprise me"],
     ),
     (
-        "What would you like the music to do?",
-        ["Help me relax", "Give me a lift", "Help me focus", "Make me want to move", "Surprise me"],
+        "What should the music help you do?",
+        ["Unwind", "Feel uplifted", "Focus", "Move around", "Take me somewhere new"],
+    ),
+    (
+        "Pick a scene for your imaginary music video:",
+        ["Stars over a quiet lake", "A sunny road trip", "A big team victory", "A mysterious night walk"],
     ),
 ]
 
 ANSWER_MOODS = {
-    "Low and peaceful": {"Relaxing": 3, "Smooth": 2, "Warm": 1, "Dreamy": 1},
-    "Steady and thoughtful": {"Reflective": 3, "Sophisticated": 2, "Soulful": 1, "Storytelling": 1},
-    "Bright and lively": {"Upbeat": 3, "Happy": 2, "Energetic": 2, "Uplifting": 2},
-    "Big and powerful": {"Empowering": 3, "Epic": 2, "Dramatic": 2, "Intense": 2},
+    "Quiet sunrise": {"Relaxing": 3, "Smooth": 2, "Warm": 1, "Dreamy": 1},
+    "Steady cruise": {"Reflective": 3, "Sophisticated": 2, "Soulful": 1, "Storytelling": 1},
+    "Colorful dance scene": {"Upbeat": 3, "Happy": 2, "Energetic": 2, "Uplifting": 2},
+    "Hero moment": {"Empowering": 3, "Epic": 2, "Dramatic": 2, "Intense": 2},
     "Calm": {"Relaxing": 2, "Smooth": 2, "Warm": 1},
     "Thoughtful": {"Reflective": 2, "Sophisticated": 2, "Soulful": 1, "Storytelling": 1},
     "Cheerful": {"Happy": 2, "Upbeat": 2, "Uplifting": 2},
     "Confident": {"Empowering": 2, "Cool": 1, "Epic": 1},
     "Dreamy": {"Dreamy": 3, "Cinematic": 1, "Relaxing": 1},
     "Intense": {"Intense": 2, "Aggressive": 2, "Rebellious": 1, "Epic": 1},
-    "Slow": {"Relaxing": 1, "Smooth": 1, "Bluesy": 1, "Soulful": 1},
-    "Medium": {"Warm": 1, "Reflective": 1, "Upbeat": 1},
-    "Fast": {"Energetic": 2, "Upbeat": 1, "Rebellious": 1, "Aggressive": 1},
-    "No preference": {},
-    "Help me relax": {"Relaxing": 3, "Smooth": 1, "Dreamy": 1},
-    "Give me a lift": {"Uplifting": 3, "Upbeat": 2, "Empowering": 1, "Happy": 1},
-    "Help me focus": {"Sophisticated": 2, "Cinematic": 1, "Smooth": 1, "Reflective": 1},
-    "Make me want to move": {"Energetic": 3, "Upbeat": 2, "Rebellious": 1},
+    "Slow stroll": {"Relaxing": 1, "Smooth": 1, "Bluesy": 1, "Soulful": 1},
+    "Easygoing": {"Warm": 1, "Reflective": 1, "Upbeat": 1},
+    "Full speed": {"Energetic": 2, "Upbeat": 1, "Rebellious": 1, "Aggressive": 1},
     "Surprise me": {},
+    "Unwind": {"Relaxing": 3, "Smooth": 1, "Dreamy": 1},
+    "Feel uplifted": {"Uplifting": 3, "Upbeat": 2, "Empowering": 1, "Happy": 1},
+    "Focus": {"Sophisticated": 2, "Cinematic": 1, "Smooth": 1, "Reflective": 1},
+    "Move around": {"Energetic": 3, "Upbeat": 2, "Rebellious": 1},
+    "Take me somewhere new": {},
+    "Stars over a quiet lake": {"Dreamy": 2, "Relaxing": 2, "Cinematic": 1},
+    "A sunny road trip": {"Uplifting": 2, "Warm": 1, "Upbeat": 1},
+    "A big team victory": {"Empowering": 2, "Epic": 2, "Energetic": 1},
+    "A mysterious night walk": {"Dreamy": 1, "Dramatic": 2, "Reflective": 1, "Cinematic": 1},
 }
 
 MOOD_FAMILIES = {
@@ -142,8 +150,8 @@ class RecommenderApp(tk.Tk):
         super().__init__()
         self.songs = songs
         self.title("Mood Song Recommender")
-        self.geometry("620x610")
-        self.minsize(520, 540)
+        self.geometry("620x700")
+        self.minsize(520, 620)
 
         outer = ttk.Frame(self, padding=22)
         outer.pack(fill="both", expand=True)
